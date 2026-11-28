@@ -74,7 +74,7 @@ Effort is for one developer working with coding agents, in focused days.
 - Rewrite the README for strangers: install, OBS, hooks, privacy.
 - Final history secret scan (2026-11-01 scan was clean), then flip the repo public **if the owner decides to** (still open).
 - Ship the landing page (`landing/`) at `https://vibelogs.dev` (done 2026-11-01: live, `www` redirects to the apex, see `landing/DEPLOY.md`) and the n8builds.dev upcoming-page section (n8builds-web PR #117).
-  Every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`.
+  Every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`. (2026-11-26: the VibeLog waitlist on n8builds.dev was removed, so this link no longer works and the landing page no longer has it.)
 
 ### M1 - Installable and multi-agent (about 5-8 days)
 
@@ -154,7 +154,7 @@ Stop work on VibeLog entirely if, after M1, fewer than 3 external users keep it 
 |---|---|---|
 | 2026-11-01 | Model: self-host free and open source from the start; "hosted by us" is a paid plan (planned), same as Relink. No free hosted tier at launch. | Decided |
 | 2026-11-01 | Domain: the owner owns `vibelogs.dev`; `https://vibelogs.dev` is canonical. `vibelog.live` looked unregistered via RDAP (unconfirmed, not purchased). `vibelog.n8builds.dev` dropped. | Decided |
-| 2026-11-01 | Waitlist: every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`. | Decided |
+| 2026-11-01 | Waitlist: every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`. Superseded 2026-11-26: the n8builds.dev waitlist for VibeLog was removed and the landing page link is gone. | Decided |
 | 2026-11-01 | Public dollar spend: decided 2026-11-01: hide dollar spend publicly by default; owner may change this back; flip `publicShowCost` to restore. | Decided, implemented |
 | 2026-11-01 | License: MIT (`LICENSE` at the repo root). | Decided, done |
 | 2026-11-01 | Make the repository public now, before M0 is finished. | Decided, done |
