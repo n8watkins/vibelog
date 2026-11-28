@@ -175,7 +175,7 @@ Alternatives if the owner wants a clean, ownable name:
 1. **Model:** self-host free and open source from the start; "hosted by us" is a paid plan, planned.
    No free hosted tier at launch (reasoning above); pricing stays marked "planned".
 2. **Domain:** `https://vibelogs.dev` is canonical; `vibelog.live` is noted as an unpurchased option.
-3. **Waitlist:** every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`.
+3. **Waitlist:** every early-access CTA links to `https://n8builds.dev/upcoming?interest=vibelog#vibelog`. (2026-11-26: the VibeLog waitlist on n8builds.dev was removed, so this link no longer works and the landing page no longer has it.)
 4. **Public dollar spend:** hidden by default.
    Decided 2026-11-01: hide dollar spend publicly by default; owner may change this back; flip `publicShowCost` to restore.
 

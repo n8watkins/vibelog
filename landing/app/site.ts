@@ -14,7 +14,4 @@ export const SITE_DESCRIPTION =
 export const REPO_URL = "https://github.com/n8watkins/vibelog";
 export const RELEASE_URL = "https://github.com/n8watkins/vibelog/releases/tag/v0.1.0";
 
-/** Hosted-version interest goes to the shared n8builds.dev upcoming page. */
-export const WAITLIST_URL = "https://n8builds.dev/upcoming?interest=vibelog#vibelog";
-
 export const N8BUILDS_URL = "https://n8builds.dev";

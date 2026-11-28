@@ -19,7 +19,7 @@ import {
   IconUsers,
 } from "./icons";
 import { Reveal } from "./reveal";
-import { N8BUILDS_URL, RELEASE_URL, REPO_URL, SITE_DESCRIPTION, SITE_URL, WAITLIST_URL } from "./site";
+import { N8BUILDS_URL, RELEASE_URL, REPO_URL, SITE_DESCRIPTION, SITE_URL } from "./site";
 
 /* ------------------------------------------------------------------ */
 /* Building blocks                                                     */
@@ -528,9 +528,6 @@ export default function Home() {
                   What works, what doesn&apos;t yet.
                 </h2>
               </div>
-              <a href={WAITLIST_URL} className="text-sm text-muted underline underline-offset-4 hover:text-ink">
-                Hear about the hosted version
-              </a>
             </div>
             <div className="mt-10 grid gap-4 md:grid-cols-3">
               {ROADMAP.map((col) => (

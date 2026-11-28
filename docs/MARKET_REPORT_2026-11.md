@@ -119,7 +119,7 @@ Streaming is the wedge and the most visual demo; the share page and embed are th
 
 1. The owner's own vibe coding streams: the HUD is on screen every stream, which is a live demo with every broadcast.
 2. The "powered by VibeLog" badge on `/live`, embeds and share cards (the Calendly/Linktree loop).
-3. n8builds.dev: an upcoming-products page with a VibeLog section and waitlist (`/upcoming?interest=vibelog#vibelog`); the landing page itself lives at `https://vibelogs.dev`.
+3. n8builds.dev: an upcoming-products page with a VibeLog section and waitlist (`/upcoming?interest=vibelog#vibelog`); the landing page itself lives at `https://vibelogs.dev`. (Update 2026-11-26: the VibeLog waitlist on n8builds.dev was removed.)
 4. X: daily share cards from the owner's sessions; each card is an ad.
 5. Open-source discovery: GitHub, Hacker News "Show HN", r/ClaudeAI, the ccusage and Claude Code communities, awesome-claude-code lists.
 6. Partnerships with other coding streamers: give them a themed setup for free in exchange for visibility.

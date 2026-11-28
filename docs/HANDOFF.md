@@ -16,6 +16,8 @@ multi-tenant product). If anything here disagrees with
 > no longer writes real state. License and going public are still open. See `docs/PRODUCT.md` and
 > `docs/DELIVERY_PLAN.md` section 6.
 >
+> **Update 2026-11-26:** the VibeLog waitlist on n8builds.dev was removed, so the waitlist link above is dead and the landing page no longer links to it.
+>
 > **Current state (2026-06-20):** `master @ 475da63`, **pushed to `origin/master`**. **100 src tests
 > pass; 38 worker tests pass (27 in worker.test.ts + 11 in roundtrip.test.ts — the worker `test`
 > script globs both via `src/*.test.ts`), typecheck clean (root + worker).**
