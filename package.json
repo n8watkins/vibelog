@@ -21,7 +21,7 @@
     "commander": "^15.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "release-kit": "github:n8watkins/release-kit#v2.9.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
